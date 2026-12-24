@@ -1,0 +1,29 @@
+========================================
+FILE 1: index.html  (Homepage)
+========================================
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;&lt;body style=&quot;font-family:sans-serif;max-width:600px;margin:40px auto&quot;&gt;
+&lt;h1&gt;FocusKite Uploader&lt;/h1&gt;
+&lt;p&gt;Personal tool to upload videos to my own Google Drive folder (FocusKite_Uploads). &lt;a href=&quot;privacy.html&quot;&gt;Privacy Policy&lt;/a&gt;&lt;/p&gt;
+&lt;/body&gt;&lt;/html&gt;
+
+
+========================================
+FILE 2: privacy.html  (Privacy Policy)
+========================================
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;&lt;body style=&quot;font-family:sans-serif;max-width:600px;margin:40px auto&quot;&gt;
+&lt;h1&gt;Privacy Policy - FocusKite Uploader&lt;/h1&gt;
+&lt;p&gt;FocusKite Uploader only uses the Google Drive API (drive.file scope) to upload videos to the owner&#39;s own Google Drive folder. No personal data is collected, stored, sold, or shared with third parties. Contact: ranjanrishi933@gmail.com&lt;/p&gt;
+&lt;/body&gt;&lt;/html&gt;
+
+
+========================================
+Google Cloud Branding Page URLs
+(GitHub Pages Save karne ke 1-2 min baad)
+========================================
+Homepage URL:
+https://ranjanrishi933-blip.github.io/focuskite-uploader/
+
+Privacy Policy URL:
+https://ranjanrishi933-blip.github.io/focuskite-uploader/privacy.html
